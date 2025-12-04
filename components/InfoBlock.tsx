@@ -1,5 +1,5 @@
 import React from 'react';
-import { Check, MessageSquare } from 'lucide-react';
+import { Check, MessageSquare, Bot } from 'lucide-react';
 
 export const InfoBlock: React.FC = () => {
   const capabilities = [
@@ -81,4 +81,3 @@ export const InfoBlock: React.FC = () => {
     </div>
   );
 };
-import { Bot } from 'lucide-react';
